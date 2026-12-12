@@ -17,7 +17,7 @@ const evalExpression = (expr: string) => {
 
     while (expr) {
         // 尝试解析数值
-        m = expr.match(/^-?(?:\.?\d+|\d+\.\d*)/);
+        m = expr.match(/^-?(?:\d+(?:\.\d*)?|\.\d+)/);
         if (m) {
             const n = parseFloat(m[0])
             tks.push(n);

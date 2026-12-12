@@ -199,7 +199,7 @@ $submit.onclick = async () => {
     const alipay = $alipay.value;
     const amountParsed = (() => {
         try {
-            return evalExpression($amount.value);
+            return $amount.value ? evalExpression($amount.value) : null;
         } catch {
             return null;
         }
