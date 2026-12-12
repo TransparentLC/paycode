@@ -9,14 +9,14 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@fullhuman/postcss-purgecss": "^8.0.0",
-    "rollup-plugin-visualizer": "^7.1.1",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
+    "rollup-plugin-visualizer": "^7.3.0",
     "typescript": "^6.0.2",
-    "vite": "^8.3.2",
+    "vite": "^8.4.2",
     "vite-plugin-html": "^3.2.2"
   },
   "dependencies": {
-    "@knadh/oat": "^0.8.0",
+    "@knadh/oat": "^1.1.0",
     "qr-scanner": "^1.4.2",
     "qrcode-generator": "^2.0.4"
   }
